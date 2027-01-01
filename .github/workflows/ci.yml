@@ -27,7 +27,7 @@ jobs:
       - name: Versão do golangci-lint (Makefile)
         id: lint
         run: echo "version=$(sed -n 's/^GOLANGCI_LINT_VERSION *:= *//p' Makefile)" >> "$GITHUB_OUTPUT"
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ steps.lint.outputs.version }}
           install-only: true
